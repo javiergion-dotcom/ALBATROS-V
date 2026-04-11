@@ -4,58 +4,191 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ALBATROS | Experiencias en la ría del Eo</title>
+
 <style>
-body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#0f1419;color:white}
-header{position:absolute;top:0;width:100%;display:flex;justify-content:space-between;padding:20px 40px;z-index:10}
-.logo{font-size:20px;letter-spacing:2px}
-.lang{font-size:14px}
-.hero{height:100vh;background:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1600&auto=format&fit=crop') center/cover;display:flex;align-items:center}
-.overlay{background:rgba(0,0,0,.55);width:100%;padding:40px}
-h1{font-size:42px;margin:0 0 20px 0}
-p{font-size:18px}
-.btn{display:inline-block;margin-top:20px;padding:12px 24px;background:#d4a85c;color:black;text-decoration:none;font-weight:bold}
-.section{padding:60px 40px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
-.card{background:#1f2933;padding:20px;border-radius:10px;text-align:center}
-footer{background:#000;padding:40px;text-align:center}
+
+body{
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+background:#0f1e2e;
+color:#ffffff;
+}
+
+/* HEADER */
+
+header{
+position:absolute;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+padding:20px 40px;
+z-index:10;
+}
+
+.logo{
+font-size:20px;
+letter-spacing:2px;
+font-weight:bold;
+}
+
+.lang{
+font-size:14px;
+opacity:0.9;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1600&auto=format&fit=crop') center/cover;
+display:flex;
+align-items:center;
+}
+
+.overlay{
+background:rgba(15,30,46,0.7);
+width:100%;
+padding:40px;
+}
+
+h1{
+font-size:42px;
+margin:0 0 20px 0;
+}
+
+h2{
+margin-bottom:15px;
+}
+
+p{
+font-size:18px;
+line-height:1.5;
+}
+
+/* BOTÓN */
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:14px 28px;
+background:#d4a85c;
+color:#0f1e2e;
+text-decoration:none;
+font-weight:bold;
+border-radius:4px;
+transition:0.2s;
+}
+
+.btn:hover{
+background:#f4e3c1;
+}
+
+/* SECCIONES */
+
+.section{
+padding:60px 40px;
+}
+
+/* GRID */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1a2c3d;
+padding:25px;
+border-radius:10px;
+text-align:center;
+font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+background:#000000;
+padding:40px;
+text-align:center;
+font-size:16px;
+}
+
 </style>
+
 </head>
+
 <body>
+
 <header>
-  <div class="logo">ALBATROS</div>
-  <div class="lang">🇪🇸 ES | GA</div>
+<div class="logo">ALBATROS</div>
+<div class="lang">🇪🇸 ES | 🇬🇦 GA</div>
 </header>
 
+<!-- HERO -->
+
 <div class="hero">
-  <div class="overlay">
-    <h1>Disfruta el Eo durante todo el día</h1>
-    <p>Motos de agua · Paseos · Alquiler · Pesca · Experiencias privadas</p>
-    <p>Todo lo que puedas imaginar en el Eo… pregúntanos</p>
-    <a href="#contacto" class="btn">Consultar / Reservar</a>
-  </div>
+<div class="overlay">
+
+<h1>Disfruta el Eo durante todo el día</h1>
+
+<p>Motos de agua · Paseos · Alquiler · Pesca · Experiencias privadas</p>
+
+<p>Todo lo que puedas imaginar en el Eo… pregúntanos</p>
+
+<a href="#contacto" class="btn">Consultar / Reservar</a>
+
+</div>
 </div>
 
-<div class="section">
-  <h2>La ría del Eo, en Ribadeo, donde Asturias y Galicia se encuentran</h2>
-  <p>Uno de los lugares más especiales del norte para disfrutar del mar.</p>
-</div>
+<!-- UBICACIÓN -->
 
 <div class="section">
-  <h2>Una experiencia que no te puedes perder</h2>
-  <div class="grid">
-    <div class="card">Motos de agua</div>
-    <div class="card">Paseos por la ría</div>
-    <div class="card">Alquiler de embarcaciones</div>
-    <div class="card">Pesca</div>
-    <div class="card">Tren turístico</div>
-    <div class="card">Experiencias privadas</div>
-  </div>
+<h2>La ría del Eo, en Ribadeo, donde Asturias y Galicia se encuentran</h2>
+<p>Uno de los lugares más especiales del norte para disfrutar del mar.</p>
 </div>
 
-<div class="section">
-  <h2>Salidas diarias</h2>
-  <p>Mañana · Mediodía · Tarde</p>
-  <p>Recomendado reservar con antelación</p>
-</div>
+<!-- EXPERIENCIAS -->
 
 <div class="section">
+<h2>Una experiencia que no te puedes perder</h2>
+
+<div class="grid">
+<div class="card">Motos de agua</div>
+<div class="card">Paseos por la ría</div>
+<div class="card">Alquiler de embarcaciones</div>
+<div class="card">Pesca</div>
+<div class="card">Tren turístico</div>
+<div class="card">Experiencias privadas</div>
+</div>
+
+</div>
+
+<!-- HORARIOS -->
+
+<div class="section">
+<h2>Salidas diarias</h2>
+<p>Mañana · Mediodía · Tarde</p>
+<p>Recomendado reservar con antelación</p>
+</div>
+
+<!-- SUNSET -->
+
+<div class="section">
+<h2>Y al final del día…</h2>
+<h1>La puesta de sol</h1>
+
+<a href="#contacto" class="btn">Reserva tu experiencia</a>
+
+</div>
+
+<!-- CONTACTO -->
+
+<footer id="contacto">
+<p>📞 982 XXX XXX</p>
+<p>WhatsApp disponible</p>
+</footer>
+
+</body>
+</html>
