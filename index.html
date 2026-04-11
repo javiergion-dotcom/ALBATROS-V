@@ -95,13 +95,6 @@ body{
   display:block;
 }
 
-.flag-spain{
-  width:26px;
-  height:18px;
-  display:block;
-  border:1px solid rgba(0,0,0,.15);
-}
-
 .phones{
   display:flex;
   flex-direction:column;
@@ -350,12 +343,88 @@ footer{
     <div class="contact-label">Contáctanos</div>
 
     <div class="lang">
-      <!-- Bandera de España integrada -->
-      <svg class="flag-spain" viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg" aria-label="España">
-        <rect width="30" height="20" fill="#c60b1e"/>
-        <rect y="5" width="30" height="10" fill="#ffc400"/>
-      </svg>
+      <img src="esp.png" alt="España" class="flag">
+      <img src="galicia.png" alt="Galicia" class="flag">
+    </div>
 
-      <!-- Bandera de Galicia desde tu repositorio -->
-      <img src="plg.png" alt="Galicia" class="flag">
-    </
+    <div class="phones">
+      <div class="contact-phone">982 XXX XXX</div>
+      <div class="contact-phone">696 504 239</div>
+    </div>
+  </div>
+
+</header>
+
+<section class="hero">
+  <div class="hero-box">
+    <div class="hero-mini">Entre Asturias y Galicia</div>
+    <h1>Disfruta la ría del Eo con nosotros</h1>
+    <p>Cualquier actividad en la ría del Eo te sorprenderá.</p>
+    <p>Motos de agua, paseos, alquiler, pesca, experiencias privadas y mucho más.</p>
+    <a href="#reserva" class="btn">Consultar / Reservar</a>
+  </div>
+</section>
+
+<section class="booking" id="reserva">
+  <h2>Consulta día y hora</h2>
+  <p>Toca en el día y se abrirá el calendario. Elige hora y actividad para reservar o informarte.</p>
+
+  <form class="booking-form">
+    <input type="date" required>
+    <input type="time" required>
+
+    <select required>
+      <option value="">Selecciona actividad</option>
+      <option>Motos de agua</option>
+      <option>Paseo en barco</option>
+      <option>Pesca</option>
+      <option>Experiencia privada</option>
+      <option>Consulta general</option>
+    </select>
+
+    <button type="submit">Consultar disponibilidad</button>
+  </form>
+</section>
+
+<section class="section">
+  <h2>Una experiencia que no te puedes perder</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Motos de agua</h3>
+      <p>Velocidad, mar y libertad para quienes buscan emoción.</p>
+    </div>
+
+    <div class="card">
+      <h3>Paseos por la ría</h3>
+      <p>Descubre el Eo desde dentro, con calma y paisaje.</p>
+    </div>
+
+    <div class="card">
+      <h3>Alquiler</h3>
+      <p>Tu plan, tu ritmo y el mar a tu manera.</p>
+    </div>
+
+    <div class="card">
+      <h3>Pesca</h3>
+      <p>Una jornada diferente, con esencia marinera de siempre.</p>
+    </div>
+
+    <div class="card">
+      <h3>Experiencias privadas</h3>
+      <p>Pareja, familia, amigos o grupos. Adaptado a vosotros.</p>
+    </div>
+
+    <div class="card">
+      <h3>Consulta horarios</h3>
+      <p>Infórmate de salidas, disponibilidad y opciones del día.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  ALBATROS V · Ría del Eo · Ribadeo · 982 XXX XXX · 696 504 239
+</footer>
+
+</body>
+</html>
