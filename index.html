@@ -13,14 +13,14 @@ background:#0f1e2e;
 color:#ffffff;
 }
 
-/* ===== BARRA ARRIBA ===== */
+/* ===== HEADER LIMPIO ===== */
 
 .topbar{
 position:fixed;
 top:0;
 left:0;
 width:100%;
-height:65px;
+height:60px;
 background:#ffffff;
 color:#0f1e2e;
 display:flex;
@@ -46,67 +46,37 @@ font-weight:600;
 }
 
 .right{
-display:flex;
-align-items:center;
-gap:10px;
-}
-
-.contact{
 font-size:12px;
-font-weight:700;
 text-align:right;
-line-height:1.2;
-}
-
-.lang{
-display:flex;
-align-items:center;
-gap:4px;
-font-size:12px;
 font-weight:700;
 }
 
-.flag{
-height:12px;
-}
-
-/* ===== HERO ===== */
+/* ===== HERO SIN FALLOS ===== */
 
 .hero{
-margin-top:65px;
-height:90vh;
-background:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1600&auto=format&fit=crop') center/cover;
+margin-top:60px;
+height:85vh;
+background:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
 display:flex;
 align-items:center;
 }
 
 .overlay{
-background:rgba(15,30,46,0.7);
+background:rgba(15,30,46,0.8);
 width:100%;
 padding:30px;
 }
 
 h1{
 font-size:34px;
-margin-bottom:15px;
+margin-bottom:10px;
 }
 
 p{
 font-size:17px;
 }
 
-.btn{
-display:inline-block;
-margin-top:20px;
-padding:12px 22px;
-background:#d4a85c;
-color:#0f1e2e;
-text-decoration:none;
-font-weight:bold;
-border-radius:4px;
-}
-
-/* ===== RESERVA ===== */
+/* ===== CALENDARIO ===== */
 
 .booking{
 background:#12263a;
@@ -115,29 +85,36 @@ text-align:center;
 }
 
 .booking h2{
-margin-bottom:10px;
+margin-bottom:15px;
 }
 
-.booking-form{
+.calendar-box{
 display:flex;
-flex-wrap:wrap;
-gap:10px;
-justify-content:center;
+flex-direction:column;
+align-items:center;
+gap:12px;
 }
 
-.booking-form input,
-.booking-form select{
-padding:10px;
+/* inputs estilo booking */
+
+input, select{
+padding:12px;
 border:none;
-border-radius:4px;
+border-radius:5px;
+font-size:15px;
+width:250px;
+max-width:90%;
 }
 
-.booking-form button{
-padding:10px 20px;
+/* botón */
+
+button{
+padding:12px 20px;
 background:#d4a85c;
 border:none;
 font-weight:bold;
 cursor:pointer;
+border-radius:5px;
 }
 </style>
 </head>
@@ -146,28 +123,13 @@ cursor:pointer;
 
 <header class="topbar">
 
-<div class="brand">
-ALBATROS
-</div>
+<div class="brand">ALBATROS</div>
 
-<div class="center">
-Ría del Eo · Ribadeo
-</div>
+<div class="center">Ría del Eo · Ribadeo</div>
 
 <div class="right">
-
-<div class="contact">
 Contáctanos<br>
-982 XXX XXX<br>
 696 504 239
-</div>
-
-<div class="lang">
-ES 
-<img src="PLG.png" class="flag">
-GA
-</div>
-
 </div>
 
 </header>
@@ -177,23 +139,25 @@ GA
 
 <h1>Disfruta la ría del Eo</h1>
 
-<p>Múltiples actividades en la ría del Eo, con la experiencia de toda una vida en el mar</p>
-
-<a href="#" class="btn">Consultar</a>
+<p>Múltiples actividades con la experiencia de toda una vida en el mar</p>
 
 </div>
 </div>
 
 <div class="booking">
 
-<h2>Consulta día y hora</h2>
+<h2>Elige tu día</h2>
 
-<form class="booking-form">
+<div class="calendar-box">
 
-<input type="date" required>
-<input type="time" required>
+<!-- calendario real -->
+<input type="date">
 
-<select required>
+<!-- hora -->
+<input type="time">
+
+<!-- actividad -->
+<select>
 <option>Actividad</option>
 <option>Motos de agua</option>
 <option>Paseo</option>
@@ -203,7 +167,7 @@ GA
 
 <button>Consultar disponibilidad</button>
 
-</form>
+</div>
 
 </div>
 
