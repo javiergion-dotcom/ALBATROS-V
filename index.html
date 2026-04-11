@@ -1,239 +1,247 @@
-V<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Albatros EO</title>
+<title>ALBATROS V</title>
 
 <style>
-
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-}
+*{box-sizing:border-box}
 
 body{
-font-family:Arial,Helvetica,sans-serif;
-color:white;
-background:black;
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:#0f1e2e;
+  color:#ffffff;
+}
+
+/* ===== BARRA SUPERIOR ===== */
+
+.topbar{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:78px;
+  background:#ffffff;
+  color:#0f1e2e;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 18px;
+  border-bottom:2px solid #0f1e2e;
+  z-index:1000;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  min-width:280px;
+}
+
+.brand svg{
+  height:46px;
+  width:auto;
+  display:block;
+  margin-top:8px;
+}
+
+.center-text{
+  text-align:center;
+  flex:1;
+  padding:0 14px;
+}
+
+.center-main{
+  font-size:17px;
+  font-weight:700;
+}
+
+.center-sub{
+  font-size:12px;
+  color:#7b6a4b;
+  margin-top:4px;
+}
+
+.right{
+  min-width:240px;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-end;
+  justify-content:center;
+  line-height:1.2;
+}
+
+.contact-label{
+  color:#d4a85c;
+  font-size:11px;
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:1px;
+  margin-bottom:4px;
+}
+
+.contact-phone{
+  font-size:13px;
+  font-weight:700;
 }
 
 /* ===== HERO ===== */
 
 .hero{
-height:100vh;
-background:
-linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.75)),
-url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
-background-size:cover;
-background-position:center;
-display:flex;
-flex-direction:column;
-justify-content:space-between;
-padding:20px;
+  margin-top:78px;
+  min-height:88vh;
+  background:
+    linear-gradient(rgba(15,30,46,0.80), rgba(15,30,46,0.80)),
+    url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1600&auto=format&fit=crop');
+  background-size:cover;
+  background-position:center center;
+  background-repeat:no-repeat;
+  display:flex;
+  align-items:center;
+  padding:40px 30px;
 }
 
-/* ===== TOP ===== */
-
-.top{
-display:flex;
-justify-content:space-between;
-align-items:center;
+.hero-box{
+  max-width:780px;
 }
 
-.top span{
-font-size:12px;
-letter-spacing:2px;
-opacity:.8;
+.hero-mini{
+  color:#f2d7a2;
+  font-size:15px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  margin-bottom:14px;
 }
 
-.btn-top{
-border:1px solid rgba(255,255,255,.4);
-padding:10px 18px;
-border-radius:30px;
-text-decoration:none;
-color:white;
+h1{
+  font-size:52px;
+  margin:0 0 18px 0;
+  line-height:1.08;
 }
 
-/* ===== CENTRO ===== */
-
-.center{
-text-align:center;
-margin-top:auto;
-margin-bottom:auto;
+.hero p{
+  font-size:20px;
+  line-height:1.55;
+  margin:10px 0;
 }
 
-.logo{
-font-size:clamp(50px,10vw,120px);
-font-weight:800;
-letter-spacing:8px;
+.btn{
+  display:inline-block;
+  margin-top:22px;
+  padding:14px 28px;
+  background:#d4a85c;
+  color:#0f1e2e;
+  text-decoration:none;
+  font-weight:700;
+  border-radius:4px;
 }
 
-.eo{
-font-size:clamp(18px,3vw,36px);
-letter-spacing:12px;
-margin-top:10px;
-opacity:.9;
+/* ===== MÓVIL ===== */
+
+@media (max-width: 900px){
+
+  .topbar{
+    height:auto;
+    flex-direction:column;
+    gap:8px;
+    padding:10px 12px;
+  }
+
+  .brand{
+    min-width:auto;
+    justify-content:center;
+  }
+
+  .brand svg{
+    height:40px;
+    margin-top:6px;
+  }
+
+  .center-text{
+    padding:0;
+  }
+
+  .center-main{
+    font-size:15px;
+  }
+
+  .right{
+    min-width:auto;
+    align-items:center;
+  }
+
+  .hero{
+    margin-top:132px;
+    min-height:76vh;
+    padding:34px 22px;
+  }
+
+  h1{
+    font-size:36px;
+  }
+
+  .hero p{
+    font-size:18px;
+  }
 }
-
-.sub{
-font-size:clamp(20px,3vw,28px);
-margin-top:20px;
-}
-
-.desc{
-max-width:700px;
-margin:20px auto;
-opacity:.9;
-line-height:1.6;
-}
-
-.buttons{
-display:flex;
-justify-content:center;
-gap:15px;
-flex-wrap:wrap;
-margin-top:25px;
-}
-
-.btn-main{
-background:white;
-color:black;
-padding:14px 26px;
-border-radius:30px;
-text-decoration:none;
-font-weight:bold;
-}
-
-.btn-alt{
-border:1px solid rgba(255,255,255,.4);
-padding:14px 26px;
-border-radius:30px;
-text-decoration:none;
-color:white;
-}
-
-/* ===== ZONAS ===== */
-
-.tags{
-margin-top:25px;
-display:flex;
-justify-content:center;
-gap:10px;
-flex-wrap:wrap;
-}
-
-.tags span{
-border:1px solid rgba(255,255,255,.3);
-padding:8px 14px;
-border-radius:30px;
-font-size:13px;
-}
-
-/* ===== BLOQUE ===== */
-
-.section{
-padding:60px 20px;
-text-align:center;
-background:#0d0f12;
-}
-
-.section h2{
-font-size:32px;
-margin-bottom:15px;
-}
-
-.section p{
-max-width:700px;
-margin:auto;
-opacity:.8;
-line-height:1.6;
-}
-
-/* ===== CONTACTO ===== */
-
-.contact{
-padding:60px 20px;
-text-align:center;
-background:#111;
-}
-
-.contact a{
-display:inline-block;
-margin:10px;
-padding:14px 24px;
-background:white;
-color:black;
-text-decoration:none;
-border-radius:30px;
-font-weight:bold;
-}
-
-footer{
-padding:20px;
-text-align:center;
-font-size:12px;
-opacity:.6;
-}
-
 </style>
 </head>
-
 <body>
 
-<div class="hero">
+<header class="topbar">
 
-<div class="top">
-<span>OPERADO POR ALBATROS</span>
-<a href="#" class="btn-top">Reservas</a>
-</div>
+  <div class="brand">
+    <svg viewBox="0 0 420 130" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Albatros V">
+      <defs>
+        <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#e6c98d"/>
+          <stop offset="100%" stop-color="#b9923b"/>
+        </linearGradient>
+      </defs>
 
-<div class="center">
+      <path d="M220 24 A58 58 0 0 0 120 24" fill="none" stroke="url(#gold)" stroke-width="6"/>
+      <circle cx="118" cy="17" r="2.2" fill="url(#gold)"/>
+      <circle cx="274" cy="26" r="2.2" fill="url(#gold)"/>
 
-<div class="logo">ALBATROS</div>
-<div class="eo">EO</div>
+      <path d="M36 76 C88 56 150 54 286 64 L264 82 C168 72 104 72 50 91 Z" fill="url(#gold)"/>
+      <path d="M86 98 C128 88 168 88 220 98" fill="none" stroke="url(#gold)" stroke-width="4"/>
+      <path d="M112 108 C154 98 194 98 246 108" fill="none" stroke="url(#gold)" stroke-width="4"/>
 
-<div class="sub">Experiencias en la ría del Eo</div>
+      <text x="185" y="120" text-anchor="middle"
+            font-family="Arial, Helvetica, sans-serif"
+            font-size="28" font-weight="700"
+            fill="#23344d" letter-spacing="3">ALBATROS V</text>
 
-<div class="desc">
-Mucho más que un paseo. Vive el Eo desde el agua con una experiencia diferente,
-entre Ribadeo, Castropol y Figueras.
-</div>
+      <text x="338" y="120" text-anchor="middle"
+            font-family="Arial, Helvetica, sans-serif"
+            font-size="12" font-weight="700"
+            fill="#b9923b" letter-spacing="2">LUXURY EXPERIENCES</text>
+    </svg>
+  </div>
 
-<div class="buttons">
-<a href="#" class="btn-main">Ver experiencias</a>
-<a href="#" class="btn-alt">Contactar</a>
-</div>
+  <div class="center-text">
+    <div class="center-main">Ría del Eo · Ribadeo</div>
+    <div class="center-sub">Múltiples actividades en la ría del Eo, con la experiencia de toda una vida en el mar</div>
+  </div>
 
-<div class="tags">
-<span>Ribadeo</span>
-<span>Castropol</span>
-<span>Figueras</span>
-<span>Ría del Eo</span>
-</div>
+  <div class="right">
+    <div class="contact-label">Contáctanos</div>
+    <div class="contact-phone">982 XXX XXX</div>
+    <div class="contact-phone">696 504 239</div>
+  </div>
 
-</div>
+</header>
 
-</div>
-
-<div class="section">
-<h2>Una experiencia distinta</h2>
-<p>
-Albatros EO no es solo navegar. Es desconectar, disfrutar y vivir la ría del Eo de una forma más moderna, más cuidada y con personalidad propia.
-</p>
-</div>
-
-<div class="contact">
-<h2>Reserva tu experiencia</h2>
-<a href="#">WhatsApp</a>
-<a href="#">Instagram</a>
-<a href="#">Facebook</a>
-</div>
-
-<footer>
-Albatros EO · Marca visible de Albatros
-</footer>
+<section class="hero">
+  <div class="hero-box">
+    <div class="hero-mini">Entre Asturias y Galicia</div>
+    <h1>Disfruta la ría del Eo con nosotros</h1>
+    <p>Cualquier actividad en la ría del Eo te sorprenderá.</p>
+    <p>Motos de agua, paseos, alquiler, pesca, experiencias privadas y mucho más.</p>
+    <a href="#" class="btn">Consultar / Reservar</a>
+  </div>
+</section>
 
 </body>
 </html>
