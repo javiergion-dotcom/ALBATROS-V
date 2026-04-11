@@ -3,42 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Albatros V | Experiencias en la Ría del Eo y Ribadeo</title>
+    <title>Albatros V | Experiencias en la Ría del Eo</title>
     <style>
-        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding: 0; color: #333; line-height: 1.6; }
+        body { margin: 0; font-family: Arial, sans-serif; background-color: #212529; color: white; }
         
+        /* Header idéntico al original con añadidos */
         header { 
             display: flex; 
             justify-content: space-between; 
             align-items: center; 
-            padding: 15px 5%; 
-            background: #fff; 
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
+            padding: 10px 5%; 
+            background: #2c3136; 
         }
-        .logo img { height: 80px; width: auto; }
-        .header-right { text-align: right; }
-        .flags img { height: 22px; margin-left: 10px; border-radius: 2px; vertical-align: middle; }
-        .phones { margin-top: 8px; font-weight: bold; }
-        .phones a { color: #0056b3; text-decoration: none; font-size: 1.1rem; display: block; }
+        .logo img { height: 100px; }
+        .header-right { text-align: right; font-size: 0.9rem; }
+        .flags img { height: 20px; margin-left: 8px; vertical-align: middle; border-radius: 2px; }
+        .phones a { color: #fff; text-decoration: none; display: block; margin-top: 5px; font-weight: bold; }
 
-        .hero { padding: 50px 20px; background: #f0f4f8; text-align: center; }
-        .hero h1 { color: #004a99; font-size: 2rem; margin-bottom: 15px; }
-        .hero p { max-width: 800px; margin: 0 auto; font-size: 1.1rem; }
+        /* Fondo con vuestra foto */
+        .hero { 
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('63925.jpg'); /* Asegúrate que este es el nombre de tu foto de fondo */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
 
-        .servicios { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; padding: 40px 5%; }
-        .card { border: 1px solid #eee; padding: 25px; border-radius: 12px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-bottom: 4px solid #0056b3; }
-        .card h3 { color: #004a99; margin-top: 0; }
-
-        .whatsapp-btn { position: fixed; width: 60px; height: 60px; bottom: 30px; right: 30px; background-color: #25d366; color: #FFF; border-radius: 50px; text-align:center; box-shadow: 2px 2px 3px #999; z-index: 100; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 30px; }
+        .hero h1 { font-size: 3rem; margin: 0; text-transform: uppercase; letter-spacing: 2px; line-height: 1.1; }
+        .servicios-short { font-size: 1.2rem; margin-top: 15px; font-weight: 300; }
         
-        footer { background: #222; color: #fff; text-align: center; padding: 20px; margin-top: 40px; }
+        .footer-text { margin-top: 30px; font-size: 1rem; border-top: 1px solid rgba(255,255,255,0.3); padding-top: 20px; }
 
         @media (max-width: 600px) {
+            .hero h1 { font-size: 2rem; }
             header { flex-direction: column; }
-            .header-right { text-align: center; margin-top: 15px; }
+            .header-right { margin-top: 10px; text-align: center; }
         }
     </style>
 </head>
@@ -46,12 +50,12 @@
 
     <header>
         <div class="logo">
-            <img src="logo.png" alt="Albatros V Ribadeo">
+            <img src="logo.png" alt="Albatros V">
         </div>
         <div class="header-right">
             <div class="flags">
-                <img src="galicia.png" alt="Galego">
-                <img src="esp.png" alt="Español">
+                <span>GAL</span> <img src="galicia.png" alt="Gallego">
+                <span style="margin-left:10px;">ESP</span> <img src="esp.png" alt="Español">
             </div>
             <div class="phones">
                 <a href="tel:+34600000000">📞 600 000 000</a>
@@ -61,30 +65,17 @@
     </header>
 
     <section class="hero">
-        <h1>Experiencias Únicas en la <span style="color:#0056b3">Ría del Eo</span></h1>
-        <p>Descubre la <strong>delimitación natural entre Galicia y Asturias</strong>. Salidas desde <strong>Ribadeo</strong>: motos de agua, alquiler de lanchas y rutas por la costa lucense y asturiana.</p>
-    </section>
+        <h1>EXPERIENCIAS ÚNICAS<br>EN LA RÍA DEL EO</h1>
+        
+        <div class="servicios-short">
+            Motos Acuáticas • Excursiones de Pesca • Alquiler de Embarcaciones
+        </div>
 
-    <section class="servicios">
-        <div class="card">
-            <h3>Motos Acuáticas</h3>
-            <p>Adrenalina pura en la Ría del Eo y mar abierto.</p>
-        </div>
-        <div class="card">
-            <h3>Alquiler de Lanchas</h3>
-            <p>Alquila tu barco en Ribadeo y sé tu propio patrón.</p>
-        </div>
-        <div class="card">
-            <h3>Rutas a las Catedrales</h3>
-            <p>Excursiones exclusivas para ver los acantilados desde el mar.</p>
+        <div class="footer-text">
+            <strong>Albatros V</strong> | Experiencias en la Ría del Eo<br>
+            Límite natural entre Galicia y Asturias
         </div>
     </section>
-
-    <a href="https://wa.me/34600000000" class="whatsapp-btn" target="_blank"><span>💬</span></a>
-
-    <footer>
-        <p>Albatros V - Ribadeo, Ría del Eo (Frontera Galicia-Asturias)</p>
-    </footer>
 
 </body>
 </html>
