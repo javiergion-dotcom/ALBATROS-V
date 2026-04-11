@@ -13,110 +13,37 @@ body{
   color:#ffffff;
 }
 
-/* ===== BARRA SUPERIOR BLANCA ===== */
-
-/* ===== FRANJA LIMPIA ===== */
+/* ===== BARRA SUPERIOR ===== */
 
 .topbar{
-position:fixed;
-top:0;
-left:0;
-width:100%;
-height:70px; /* más fina y recta */
-background:#ffffff;
-color:#0f1e2e;
-display:flex;
-align-items:center;
-justify-content:space-between;
-padding:0 20px;
-box-sizing:border-box;
-z-index:1000;
-border-bottom:2px solid #0f1e2e;
-}
-
-/* BLOQUE IZQUIERDA */
-
-.brand{
-display:flex;
-align-items:center;
-gap:10px;
-}
-
-.logo{
-height:44px;
-}
-
-/* TEXTO CENTRAL */
-
-.center-text{
-text-align:center;
-flex:1;
-padding:0 15px;
-}
-
-.center-main{
-font-size:15px;
-font-weight:700;
-}
-
-.center-sub{
-font-size:11px;
-color:#d4a85c;
-margin-top:3px;
-}
-
-/* DERECHA */
-
-.right{
-display:flex;
-align-items:center;
-gap:12px;
-}
-
-.contact{
-font-size:12px;
-font-weight:700;
-line-height:1.2;
-text-align:right;
-}
-
-.contact-label{
-color:#d4a85c;
-font-size:10px;
-}
-
-/* IDIOMAS */
-
-.lang{
-display:flex;
-align-items:center;
-gap:4px;
-font-size:12px;
-font-weight:700;
-}
-
-.flag{
-height:12px;
-}
-
-/* AJUSTE HERO */
-
-.hero{
-margin-top:70px;
-}
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:78px;
+  background:#ffffff;
+  color:#0f1e2e;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 20px;
+  box-sizing:border-box;
+  z-index:1000;
+  border-bottom:3px solid #0f1e2e;
 }
 
 .brand{
   display:flex;
   align-items:center;
-  gap:14px;
-  min-width:260px;
+  gap:12px;
+  min-width:280px;
 }
 
 .logo{
   height:52px;
   width:auto;
   object-fit:contain;
+  display:block;
 }
 
 .brand-text{
@@ -142,7 +69,7 @@ margin-top:70px;
 .center-text{
   text-align:center;
   flex:1;
-  padding:0 20px;
+  padding:0 16px;
 }
 
 .center-main{
@@ -159,23 +86,28 @@ margin-top:70px;
 .right{
   display:flex;
   align-items:center;
-  gap:18px;
+  gap:16px;
 }
 
 .contact{
   display:flex;
   flex-direction:column;
   align-items:flex-end;
-  font-size:13px;
-  font-weight:700;
-  line-height:1.3;
+  line-height:1.2;
 }
 
 .contact-label{
   color:#d4a85c;
   font-size:11px;
+  font-weight:700;
   text-transform:uppercase;
   letter-spacing:1px;
+  margin-bottom:2px;
+}
+
+.contact-phone{
+  font-size:14px;
+  font-weight:700;
 }
 
 .lang{
@@ -184,11 +116,13 @@ margin-top:70px;
   gap:6px;
   font-size:13px;
   font-weight:700;
+  white-space:nowrap;
 }
 
 .flag{
   height:14px;
   width:auto;
+  display:block;
   border-radius:2px;
 }
 
@@ -197,20 +131,29 @@ margin-top:70px;
 .hero{
   margin-top:78px;
   min-height:86vh;
-  background:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1600&auto=format&fit=crop') center/cover;
-  display:flex;
-  align-items:center;
+  background:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1600&auto=format&fit=crop') center center / cover no-repeat;
 }
 
 .overlay{
+  min-height:86vh;
   background:rgba(15,30,46,0.68);
+  display:flex;
+  align-items:center;
   width:100%;
-  padding:50px 34px;
   box-sizing:border-box;
+  padding:40px 34px;
 }
 
 .hero-box{
   max-width:760px;
+}
+
+.hero-mini{
+  color:#f2d7a2;
+  font-size:15px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  margin-bottom:14px;
 }
 
 h1{
@@ -225,14 +168,6 @@ p{
   margin:10px 0;
 }
 
-.hero-mini{
-  color:#f2d7a2;
-  font-size:15px;
-  letter-spacing:1px;
-  text-transform:uppercase;
-  margin-bottom:14px;
-}
-
 .btn{
   display:inline-block;
   margin-top:22px;
@@ -242,51 +177,6 @@ p{
   text-decoration:none;
   font-weight:bold;
   border-radius:4px;
-}
-
-/* ===== RESERVA ===== */
-
-.booking{
-  background:#12263a;
-  padding:42px 22px;
-  text-align:center;
-}
-
-.booking h2{
-  margin:0 0 10px 0;
-  font-size:32px;
-}
-
-.booking p{
-  margin:0 0 24px 0;
-  color:#d9e1e8;
-}
-
-.booking-form{
-  display:flex;
-  flex-wrap:wrap;
-  gap:12px;
-  justify-content:center;
-  align-items:center;
-}
-
-.booking-form input,
-.booking-form select{
-  padding:12px 14px;
-  border:none;
-  border-radius:4px;
-  min-width:180px;
-  font-size:15px;
-}
-
-.booking-form button{
-  padding:12px 22px;
-  border:none;
-  border-radius:4px;
-  background:#d4a85c;
-  color:#0f1e2e;
-  font-weight:700;
-  cursor:pointer;
 }
 
 /* ===== BLOQUES ===== */
@@ -328,7 +218,7 @@ footer{
   font-size:15px;
 }
 
-/* ===== RESPONSIVE ===== */
+/* ===== MÓVIL ===== */
 
 @media (max-width: 900px){
 
@@ -372,6 +262,11 @@ footer{
     margin-top:132px;
   }
 
+  .overlay{
+    min-height:auto;
+    padding:36px 22px 42px 22px;
+  }
+
   h1{
     font-size:34px;
   }
@@ -380,20 +275,12 @@ footer{
     padding:42px 20px;
   }
 
-  .section h2,
-  .booking h2{
+  .section h2{
     font-size:28px;
   }
 
   p{
     font-size:17px;
-  }
-
-  .booking-form input,
-  .booking-form select,
-  .booking-form button{
-    width:100%;
-    max-width:340px;
   }
 }
 </style>
@@ -417,9 +304,9 @@ footer{
 
   <div class="right">
     <div class="contact">
-      <span class="contact-label">Contáctanos</span>
-      <span>982 XXX XXX</span>
-      <span>696 504 239</span>
+      <div class="contact-label">Contáctanos</div>
+      <div class="contact-phone">982 XXX XXX</div>
+      <div class="contact-phone">696 504 239</div>
     </div>
 
     <div class="lang">
@@ -443,28 +330,7 @@ footer{
   </div>
 </section>
 
-<section class="booking" id="reserva">
-  <h2>Consulta día y hora</h2>
-  <p>Toca en el día y se abrirá el calendario. Elige hora y actividad para reservar o informarte.</p>
-
-  <form class="booking-form">
-    <input type="date" required>
-    <input type="time" required>
-
-    <select required>
-      <option value="">Selecciona actividad</option>
-      <option>Motos de agua</option>
-      <option>Paseo en barco</option>
-      <option>Pesca</option>
-      <option>Experiencia privada</option>
-      <option>Consulta general</option>
-    </select>
-
-    <button type="submit">Consultar disponibilidad</button>
-  </form>
-</section>
-
-<section class="section">
+<section class="section" id="reserva">
   <h2>Una experiencia que no te puedes perder</h2>
   <p>La ría del Eo, en Ribadeo, es una frontera natural entre Asturias y Galicia y uno de los lugares más especiales del norte para disfrutar del mar.</p>
 
