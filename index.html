@@ -1,11 +1,26 @@
-/* ===== TOP BAR PRO ===== */
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALBATROS | Experiencias en la ría del Eo</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+background:#0f1e2e;
+color:#ffffff;
+}
+
+/* ===== TOP BAR ===== */
 
 .topbar{
 position:fixed;
 top:0;
 left:0;
 width:100%;
-height:84px;
+height:96px;
 background:#ffffff;
 color:#0f1e2e;
 display:flex;
@@ -18,7 +33,7 @@ z-index:1000;
 
 .topbar-line{
 position:fixed;
-top:84px;
+top:96px;
 left:0;
 width:100%;
 height:6px;
@@ -26,7 +41,7 @@ background:#0f1e2e;
 z-index:999;
 }
 
-/* LOGO + MARCA */
+/* BRAND */
 
 .brand{
 display:flex;
@@ -36,9 +51,7 @@ min-width:240px;
 }
 
 .logo{
-height:48px;
-width:auto;
-object-fit:contain;
+height:52px;
 }
 
 .brand-text{
@@ -50,7 +63,6 @@ flex-direction:column;
 font-size:24px;
 font-weight:700;
 letter-spacing:2px;
-line-height:1;
 }
 
 .brand-sub{
@@ -58,10 +70,9 @@ font-size:11px;
 letter-spacing:2px;
 text-transform:uppercase;
 color:#d4a85c;
-margin-top:4px;
 }
 
-/* CENTRO */
+/* LOCATION */
 
 .location{
 text-align:center;
@@ -80,7 +91,7 @@ color:#d4a85c;
 margin-top:4px;
 }
 
-/* DERECHA */
+/* CONTACT */
 
 .contact-area{
 display:flex;
@@ -111,10 +122,65 @@ height:16px;
 border:1px solid #ddd;
 }
 
-/* HERO BAJO HEADER */
+/* ===== HERO ===== */
 
 .hero{
-margin-top:92px;
+margin-top:110px;
+height:100vh;
+background:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1600&auto=format&fit=crop') center/cover;
+display:flex;
+align-items:center;
+}
+
+.overlay{
+background:rgba(15,30,46,0.7);
+width:100%;
+padding:40px;
+}
+
+h1{
+font-size:42px;
+margin-bottom:20px;
+}
+
+p{
+font-size:18px;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:14px 28px;
+background:#d4a85c;
+color:#0f1e2e;
+text-decoration:none;
+font-weight:bold;
+border-radius:4px;
+}
+
+/* ===== SECCIONES ===== */
+
+.section{
+padding:60px 40px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1a2c3d;
+padding:25px;
+border-radius:10px;
+text-align:center;
+}
+
+footer{
+background:#000;
+padding:40px;
+text-align:center;
 }
 
 /* ===== RESPONSIVE ===== */
@@ -154,3 +220,77 @@ margin-top:130px;
 }
 
 }
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+
+<div class="brand">
+<img src="logo-albatros.png" class="logo">
+<div class="brand-text">
+<div class="brand-main">ALBATROS</div>
+<div class="brand-sub">Luxury Experiences</div>
+</div>
+</div>
+
+<div class="location">
+<div>Ría del Eo · Ribadeo</div>
+<div class="claim">La experiencia imprescindible entre Asturias y Galicia</div>
+</div>
+
+<div class="contact-area">
+
+<div class="phones">
+<span>982 XXX XXX</span>
+<span>696 504 239</span>
+</div>
+
+<div class="lang">
+<span>ES</span>
+<img src="galicia.png" class="flag">
+<span>GA</span>
+</div>
+
+</div>
+
+</header>
+
+<div class="topbar-line"></div>
+
+<div class="hero">
+<div class="overlay">
+
+<h1>Disfruta el Eo durante todo el día</h1>
+
+<p>Motos de agua · Paseos · Alquiler · Pesca · Experiencias privadas</p>
+
+<p>Todo lo que puedas imaginar en el Eo… pregúntanos</p>
+
+<a href="#" class="btn">Consultar / Reservar</a>
+
+</div>
+</div>
+
+<div class="section">
+<h2>Una experiencia que no te puedes perder</h2>
+
+<div class="grid">
+<div class="card">Motos de agua</div>
+<div class="card">Paseos por la ría</div>
+<div class="card">Alquiler de embarcaciones</div>
+<div class="card">Pesca</div>
+<div class="card">Tren turístico</div>
+<div class="card">Experiencias privadas</div>
+</div>
+
+</div>
+
+<footer>
+<p>📞 982 XXX XXX · 696 504 239</p>
+<p>WhatsApp disponible</p>
+</footer>
+
+</body>
+</html>
