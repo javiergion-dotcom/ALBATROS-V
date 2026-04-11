@@ -9,74 +9,62 @@
 body{
   margin:0;
   font-family:Arial,Helvetica,sans-serif;
-  background:#0f1e2e;
 }
 
-/* ===== BARRA SUPERIOR ===== */
+/* ===== CABECERA ===== */
 
 .topbar{
   position:fixed;
   top:0;
   width:100%;
-  height:96px;
+  height:110px;
   background:#ffffff;
   display:flex;
   align-items:center;
   justify-content:space-between;
-  padding:0 24px;
+  padding:0 20px;
   border-bottom:2px solid #10233a;
 }
 
-.brand{
-  width:30%;
-}
-
 .logo{
-  height:72px;
+  height:80px;
 }
 
 .center{
-  width:40%;
   text-align:center;
 }
 
 .center h1{
   margin:0;
-  font-size:20px;
+  font-size:22px;
   color:#10233a;
 }
 
 .center p{
-  margin:4px 0;
-  font-size:13px;
+  margin:5px 0;
+  font-size:14px;
   color:#7b6a4b;
 }
 
 .right{
-  width:30%;
   text-align:right;
 }
 
-.flags{
-  margin-bottom:6px;
-}
-
-.flag{
+.flags img{
   height:20px;
-  cursor:pointer;
-  margin-left:6px;
+  margin-left:5px;
 }
 
 .phone{
   font-weight:bold;
+  font-size:15px;
   color:#10233a;
-  font-size:14px;
 }
 
 /* ===== PORTADA ===== */
 
 .hero{
-  margin-top:96px;
+  margin-top:110px;
   height:80vh;
   background:
     linear-gradient(rgba(15,30,46,0.7), rgba(15,30,46,0.7)),
@@ -86,15 +74,15 @@ body{
   display:flex;
   align-items:center;
   padding:40px;
+  color:white;
 }
 
 .hero-box{
   max-width:700px;
-  color:white;
 }
 
 .hero-box h2{
-  font-size:56px;
+  font-size:55px;
   margin:0 0 10px 0;
 }
 
@@ -122,28 +110,24 @@ body{
 
 <div class="topbar">
 
-  <div class="brand">
+  <div>
     <img src="logo.png" class="logo">
   </div>
 
   <div class="center">
-    <h1 id="titulo">Ría del Eo · Ribadeo</h1>
-    <p id="sub1">Delimitación natural entre Asturias y Galicia</p>
-    <p id="sub2">Experiencias únicas en el Eo</p>
+    <h1>Ría del Eo · Ribadeo</h1>
+    <p>Delimitación natural entre Asturias y Galicia</p>
   </div>
 
   <div class="right">
-
     <div class="flags">
-      <img src="esp.png" class="flag" onclick="idioma('es')">
-      <img src="galicia.png" class="flag" onclick="idioma('gl')">
+      <img src="esp.png">
+      <img src="galicia.png">
     </div>
-
     <div class="phone">
       982 XXX XXX<br>
       696 504 239
     </div>
-
   </div>
 
 </div>
@@ -152,35 +136,21 @@ body{
 
 <div class="hero">
   <div class="hero-box">
-    <h2 id="hero">Experiencias en el Eo</h2>
-    <p id="hero2">Disfruta la ría del Eo con motos de agua, rutas y experiencias únicas entre Asturias y Galicia.</p>
+
+    <h2>Vive nuestras experiencias en la ría del Eo</h2>
+
+    <p>
+      Disfruta Ribadeo desde el mar, en la frontera natural entre Asturias y Galicia.
+    </p>
+
+    <p>
+      Motos de agua, rutas y experiencias únicas en el Eo.
+    </p>
+
     <a href="#" class="btn">Reservar</a>
+
   </div>
 </div>
-
-<!-- ===== SCRIPT IDIOMA ===== -->
-
-<script>
-function idioma(id){
-
-  if(id=="es"){
-    titulo.innerText="Ría del Eo · Ribadeo";
-    sub1.innerText="Delimitación natural entre Asturias y Galicia";
-    sub2.innerText="Experiencias únicas en el Eo";
-    hero.innerText="Experiencias en el Eo";
-    hero2.innerText="Disfruta la ría del Eo con motos de agua, rutas y experiencias únicas entre Asturias y Galicia";
-  }
-
-  if(id=="gl"){
-    titulo.innerText="Ría do Eo · Ribadeo";
-    sub1.innerText="Delimitación natural entre Asturias e Galicia";
-    sub2.innerText="Experiencias únicas no Eo";
-    hero.innerText="Experiencias no Eo";
-    hero2.innerText="Goza da ría do Eo con motos de auga, rutas e experiencias únicas entre Asturias e Galicia";
-  }
-
-}
-</script>
 
 </body>
 </html>
