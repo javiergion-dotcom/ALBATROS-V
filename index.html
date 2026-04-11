@@ -16,30 +16,49 @@ color:#ffffff;
 
 /* HEADER */
 
-header{
-position:absolute;
+.topbar{
+position:fixed;
 top:0;
+left:0;
 width:100%;
+background:#ffffff;
+color:#0f1e2e;
 display:flex;
 justify-content:space-between;
-padding:20px 40px;
-z-index:10;
+align-items:center;
+padding:10px 20px;
+z-index:1000;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
 }
 
 .logo{
-font-size:20px;
-letter-spacing:2px;
+height:40px;
+}
+
+.location{
+font-size:14px;
+font-weight:500;
+}
+
+.phone{
+margin-right:15px;
 font-weight:bold;
 }
 
 .lang{
 font-size:14px;
-opacity:0.9;
+}
+
+.flag{
+height:14px;
+vertical-align:middle;
+margin:0 4px;
 }
 
 /* HERO */
 
 .hero{
+margin-top:70px;
 height:100vh;
 background:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1600&auto=format&fit=crop') center/cover;
 display:flex;
@@ -77,7 +96,6 @@ color:#0f1e2e;
 text-decoration:none;
 font-weight:bold;
 border-radius:4px;
-transition:0.2s;
 }
 
 .btn:hover{
@@ -89,8 +107,6 @@ background:#f4e3c1;
 .section{
 padding:60px 40px;
 }
-
-/* GRID */
 
 .grid{
 display:grid;
@@ -106,13 +122,10 @@ text-align:center;
 font-size:18px;
 }
 
-/* FOOTER */
-
 footer{
-background:#000000;
+background:#000;
 padding:40px;
 text-align:center;
-font-size:16px;
 }
 
 </style>
@@ -121,9 +134,23 @@ font-size:16px;
 
 <body>
 
-<header>
-<div class="logo">ALBATROS</div>
-<div class="lang">🇪🇸 ES | 🇬🇦 GA</div>
+<header class="topbar">
+
+<div>
+<img src="logo.png" class="logo">
+</div>
+
+<div class="location">
+Ría del Eo · Ribadeo
+</div>
+
+<div>
+<span class="phone">📞 982 XXX XXX</span>
+<span class="lang">
+  🇪🇸 ES | <img src="galicia.png" class="flag"> GA
+</span>
+</div>
+
 </header>
 
 <!-- HERO -->
@@ -137,7 +164,7 @@ font-size:16px;
 
 <p>Todo lo que puedas imaginar en el Eo… pregúntanos</p>
 
-<a href="#contacto" class="btn">Consultar / Reservar</a>
+<a href="#" class="btn">Consultar / Reservar</a>
 
 </div>
 </div>
@@ -179,13 +206,13 @@ font-size:16px;
 <h2>Y al final del día…</h2>
 <h1>La puesta de sol</h1>
 
-<a href="#contacto" class="btn">Reserva tu experiencia</a>
+<a href="#" class="btn">Reserva tu experiencia</a>
 
 </div>
 
 <!-- CONTACTO -->
 
-<footer id="contacto">
+<footer>
 <p>📞 982 XXX XXX</p>
 <p>WhatsApp disponible</p>
 </footer>
