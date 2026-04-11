@@ -15,21 +15,95 @@ body{
 
 /* ===== BARRA SUPERIOR BLANCA ===== */
 
+/* ===== FRANJA LIMPIA ===== */
+
 .topbar{
-  position:fixed;
-  top:0;
-  left:0;
-  width:100%;
-  height:78px;
-  background:#ffffff;
-  color:#0f1e2e;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  padding:0 22px;
-  box-sizing:border-box;
-  z-index:1000;
-  border-bottom:3px solid #d4a85c;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:70px; /* más fina y recta */
+background:#ffffff;
+color:#0f1e2e;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 20px;
+box-sizing:border-box;
+z-index:1000;
+border-bottom:2px solid #0f1e2e;
+}
+
+/* BLOQUE IZQUIERDA */
+
+.brand{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo{
+height:44px;
+}
+
+/* TEXTO CENTRAL */
+
+.center-text{
+text-align:center;
+flex:1;
+padding:0 15px;
+}
+
+.center-main{
+font-size:15px;
+font-weight:700;
+}
+
+.center-sub{
+font-size:11px;
+color:#d4a85c;
+margin-top:3px;
+}
+
+/* DERECHA */
+
+.right{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.contact{
+font-size:12px;
+font-weight:700;
+line-height:1.2;
+text-align:right;
+}
+
+.contact-label{
+color:#d4a85c;
+font-size:10px;
+}
+
+/* IDIOMAS */
+
+.lang{
+display:flex;
+align-items:center;
+gap:4px;
+font-size:12px;
+font-weight:700;
+}
+
+.flag{
+height:12px;
+}
+
+/* AJUSTE HERO */
+
+.hero{
+margin-top:70px;
+}
 }
 
 .brand{
